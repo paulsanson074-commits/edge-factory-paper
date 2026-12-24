@@ -1,15 +1,6 @@
 {
   "cascade": {},
-  "macro": {
-    "HM02-20261203": {
-      "hypothesis_id": "H-M02",
-      "instrument": "USDBRL",
-      "entry_time": "2026-12-03T21:04:49Z",
-      "entry_price": 5.671599864959717,
-      "exit_date": "2026-12-24",
-      "trigger": "DXY 105.07"
-    }
-  },
+  "macro": {},
   "last_processed_bar_ms": 1792944900000,
   "last_cascade_time": ""
 }
